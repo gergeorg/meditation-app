@@ -1,9 +1,15 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+	import MeditationsList from './components/MeditationsList.vue';
+</script>
 
 <template>
-  <header></header>
+	<div class="container">
+		<header></header>
 
-  <main></main>
+		<main class="main">
+			<MeditationsList />
+		</main>
+	</div>
 </template>
 
 <style scoped></style>
