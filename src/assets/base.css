@@ -2,6 +2,7 @@
 :root {
   --color-bg: #253334;
   --color-white: #ffffff;
+  --color-black: #000000;
   --color-white-05: rgba(255, 255, 255, 0.5);
   --color-white-09: rgba(255, 255, 255, 0.9);
   --color-bg-card: #f7f3f0;
@@ -29,3 +30,15 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+	.container {
+		max-width: 1170px;
+		margin: 0 auto;
+		padding: 0 55px;
+	}
