@@ -1,15 +1,7 @@
-<script setup lang="ts">
-	import MeditationsList from './components/MeditationsList.vue';
-</script>
+<script setup lang="ts"></script>
 
 <template>
-	<div class="container">
-		<header></header>
-
-		<main class="main">
-			<MeditationsList />
-		</main>
-	</div>
+	<RouterView />
 </template>
 
 <style scoped></style>

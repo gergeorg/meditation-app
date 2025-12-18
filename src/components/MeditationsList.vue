@@ -30,7 +30,7 @@
 <style scoped>
 	.list {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(339px, 1fr));
+		grid-template-columns: repeat(2, minmax(339px, 1fr));
 		gap: 24px 22px;
 	}
 
